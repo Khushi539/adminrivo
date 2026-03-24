@@ -13,7 +13,7 @@ export const backendConfig = {
 };
 
 export const Axios = axios.create({
-  baseURL: "https://e-commerce-site-backend-1-258j.onrender.com/api",
+  baseURL: backendConfig.base,
   withCredentials: true,
 });
 
